@@ -1,0 +1,56 @@
+{
+    "users": [
+        {
+            "name": "Alex",
+            "email": "alex@email.com"
+        },
+        {
+            "name": "Martin",
+            "email": "martin@email.com"
+        },
+        {
+            "name": "Charlie",
+            "email": "charlie@email.com"
+        }
+    ],
+    "projects": [
+        {
+            "title": "CLI Tool",
+            "description": "Build tracking CLI",
+            "due_date": "2026-12-31",
+            "user_name": "Alex"
+        },
+        {
+            "title": "Mobile App",
+            "description": "iOS App",
+            "due_date": "2026-12-25",
+            "user_name": "Charlie"
+        }
+    ],
+    "tasks": [
+        {
+            "title": "Implement add-task",
+            "project_title": "CLI Tool",
+            "assigned_to": "Alex",
+            "status": "complete"
+        },
+        {
+            "title": "Write unit tests",
+            "project_title": "CLI Tool",
+            "assigned_to": "Alex",
+            "status": "incomplete"
+        },
+        {
+            "title": "Design UI",
+            "project_title": "Mobile App",
+            "assigned_to": "Charlie",
+            "status": "incomplete"
+        },
+        {
+            "title": "Code Auth",
+            "project_title": "Mobile App",
+            "assigned_to": "Charlie",
+            "status": "incomplete"
+        }
+    ]
+}
